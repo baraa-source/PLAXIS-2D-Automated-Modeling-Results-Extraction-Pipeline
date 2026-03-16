@@ -1,0 +1,5 @@
+# Python dependencies for plaxis-model-builder
+# plxscripting is bundled with PLAXIS 2D — no pip install needed.
+
+pandas>=2.0
+openpyxl>=3.1
